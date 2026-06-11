@@ -2,11 +2,11 @@
 -- Generated dari sys_template_email_202606111058.sql
 -- Total: 88 templates
 
--- Pastikan app_id 'caliana' sudah ada di app_credentials sebelum run migration ini
+-- Pastikan app_id 'caliana_vms' sudah ada di app_credentials sebelum run migration ini
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'invitation',
   'email',
   'id',
@@ -19,7 +19,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'visit_email_expo_test',
   'email',
   'id',
@@ -32,7 +32,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'visit_email_expo',
   'email',
   'id',
@@ -45,7 +45,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'activation-employee-caliana',
   'email',
   'id',
@@ -58,7 +58,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'visit_email',
   'email',
   'id',
@@ -71,7 +71,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'feedback-caliana',
   'email',
   'id',
@@ -84,7 +84,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'activation-operator-caliana',
   'email',
   'id',
@@ -97,7 +97,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'notif-reset-password',
   'email',
   'id',
@@ -110,7 +110,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'activation-caliana',
   'email',
   'id',
@@ -123,7 +123,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'forgot-pass',
   'email',
   'id',
@@ -136,7 +136,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'pra_registrasi_email',
   'email',
   'id',
@@ -149,7 +149,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'visit_email_to_resident',
   'email',
   'id',
@@ -162,7 +162,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'report_monthly',
   'email',
   'id',
@@ -176,7 +176,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'email_deduction',
   'email',
   'id',
@@ -189,7 +189,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'email_reminder',
   'email',
   'id',
@@ -203,7 +203,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'email_stop_subs',
   'email',
   'id',
@@ -216,7 +216,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'email_new_ticket',
   'email',
   'id',
@@ -229,7 +229,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'failed_payment',
   'email',
   'id',
@@ -242,7 +242,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'late_billing',
   'email',
   'id',
@@ -255,7 +255,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'pre_regis_visitor_to_resident',
   'email',
   'id',
@@ -268,7 +268,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'mycaliana-citizen-delete',
   'email',
   'id',
@@ -282,7 +282,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'arrival_pre_regis_visitor',
   'email',
   'id',
@@ -295,7 +295,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'activation-email-caliana',
   'email',
   'id',
@@ -308,7 +308,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'email_caliana_voucher',
   'email',
   'id',
@@ -321,7 +321,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'email_reject_visitor',
   'email',
   'id',
@@ -334,7 +334,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'visitor-checkin-via-receptionist-old',
   'email',
   'id',
@@ -347,7 +347,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'checkout-reminder-for-resident-every-3-hour',
   'email',
   'id',
@@ -360,7 +360,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'checkout-reminder-for-resident-when-visit-hour-end',
   'email',
   'id',
@@ -373,7 +373,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'checkout-reminder-for-visitor-when-visit-hour-end',
   'email',
   'id',
@@ -386,7 +386,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'ask-resident-after-waiting-time-timeout',
   'email',
   'id',
@@ -399,7 +399,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'notif-for-resident-the-visitor-checked-in',
   'email',
   'id',
@@ -412,7 +412,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'notif-for-resident-the-visitor-is-waiting',
   'email',
   'id',
@@ -425,7 +425,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'notif-for-resident-the-visitor-not-wait',
   'email',
   'id',
@@ -438,7 +438,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'notif-for-visitor-if-rejected',
   'email',
   'id',
@@ -451,7 +451,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'notif-for-visitor-to-waiting-resident',
   'email',
   'id',
@@ -464,7 +464,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'reminder-work-permit-will-expire',
   'email',
   'id',
@@ -477,7 +477,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'resident-pre-regis-invitation',
   'email',
   'id',
@@ -490,7 +490,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'thank-you-message-and-feedback-for-visitor',
   'email',
   'id',
@@ -503,7 +503,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'thank-you-message-for-visitor',
   'email',
   'id',
@@ -516,7 +516,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'visitor-checkin-via-kiosk',
   'email',
   'id',
@@ -529,7 +529,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'visitor-checkin-via-receptionist',
   'email',
   'id',
@@ -542,7 +542,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'visitor-checkin-with-work-permit',
   'email',
   'id',
@@ -555,7 +555,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'visitor-pre-regis-invitation',
   'email',
   'id',
@@ -568,7 +568,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'forgot-pass-banggai',
   'email',
   'id',
@@ -581,7 +581,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'mycaliana-citizen-forgot-pass',
   'email',
   'id',
@@ -594,7 +594,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'request-time-off',
   'email',
   'id',
@@ -607,7 +607,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'approved-time-off',
   'email',
   'id',
@@ -620,7 +620,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'declined-time-off',
   'email',
   'id',
@@ -633,7 +633,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'vms-bukalapak-visitor-pre-regis-invitation',
   'email',
   'id',
@@ -646,7 +646,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'vms-bukalapak-visitor-checkin-via-receptionist',
   'email',
   'id',
@@ -659,7 +659,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'vms-bukalapak-resend-resident-qr',
   'email',
   'id',
@@ -672,7 +672,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'vms-bukalapak-notif-for-visitor-if-rejected',
   'email',
   'id',
@@ -685,7 +685,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'vms-bukalapak-notif-for-visitor-if-accepted',
   'email',
   'id',
@@ -698,7 +698,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'vms-bukalapak-notif-for-resident-the-visitor-checked-in',
   'email',
   'id',
@@ -711,7 +711,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'vms-bukalapak-forgot-pass',
   'email',
   'id',
@@ -724,7 +724,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'vms-bukalapak-broadcast-resident',
   'email',
   'id',
@@ -737,7 +737,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'vms-bukalapak-activation-email-caliana',
   'email',
   'id',
@@ -750,7 +750,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'checkout-reminder-for-visitor-when-visit-hour-end-group',
   'email',
   'id',
@@ -763,7 +763,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'checkout-reminder-for-resident-when-visit-hour-end-group',
   'email',
   'id',
@@ -776,7 +776,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'checkout-reminder-for-resident-every-3-hour-group',
   'email',
   'id',
@@ -789,7 +789,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'checkout-reminder-for-resident-every-3-hour-group',
   'email',
   'id',
@@ -802,7 +802,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'ask-resident-after-waiting-time-timeout-group',
   'email',
   'id',
@@ -815,7 +815,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'notif-for-visitor-group-if-rejected',
   'email',
   'id',
@@ -828,7 +828,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'notif-for-resident-the-visitor-group-checked-in',
   'email',
   'id',
@@ -841,7 +841,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'visitor-checkin-group-via-receptionist',
   'email',
   'id',
@@ -854,7 +854,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'visitor-checkin-group-via-kiosk',
   'email',
   'id',
@@ -867,7 +867,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'resident-pre-regis-group-invitation',
   'email',
   'id',
@@ -880,7 +880,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'visitor-pre-regis-group-invitation',
   'email',
   'id',
@@ -893,7 +893,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'activation-caliana-otp',
   'email',
   'id',
@@ -906,7 +906,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'confirmation-pdp-caliana',
   'email',
   'id',
@@ -919,7 +919,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'visitor-checkin-with-work-permit-pdp',
   'email',
   'id',
@@ -932,7 +932,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'visitor-checkin-via-kiosk-pdp',
   'email',
   'id',
@@ -945,7 +945,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'visitor-checkin-via-receptionist-pdp',
   'email',
   'id',
@@ -958,7 +958,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'payslip-request',
   'email',
   'id',
@@ -971,7 +971,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'notif-for-resident-the-visitor-come',
   'email',
   'id',
@@ -984,7 +984,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'notif-for-resident-the-visitor-group-come',
   'email',
   'id',
@@ -997,7 +997,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'notif-for-visitor-if-canceled',
   'email',
   'id',
@@ -1010,7 +1010,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'thank-you-for-feedback-visitor',
   'email',
   'id',
@@ -1023,7 +1023,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'multisite-request-access-visitor-data',
   'email',
   'id',
@@ -1036,7 +1036,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'multisite-request-access-approved',
   'email',
   'id',
@@ -1049,7 +1049,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'multisite-request-access-rejected',
   'email',
   'id',
@@ -1062,7 +1062,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'multisite-break-access-for-central',
   'email',
   'id',
@@ -1075,7 +1075,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'multisite-break-access-for-substation',
   'email',
   'id',
@@ -1088,7 +1088,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'multisite-cancel-access-for-substation',
   'email',
   'id',
@@ -1101,7 +1101,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'license-management-send-license',
   'email',
   'id',
@@ -1114,7 +1114,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'apply_career',
   'email',
   'id',
@@ -1127,7 +1127,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'forgot-pass-icc',
   'email',
   'id',
@@ -1140,7 +1140,7 @@ VALUES (
 
 INSERT INTO notification_templates (app_id, name, channel, language, subject, body_html)
 VALUES (
-  'caliana',
+  'caliana_vms',
   'weekly-notification-pengajuan-banggai-dukcapil',
   'email',
   'id',
