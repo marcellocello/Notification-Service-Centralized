@@ -49,3 +49,7 @@ Thumbs.db
 *.swo
 
 package-lock.json
+
+docker-compose.override.yml
+docker-compose.local.yml
+.docker/
